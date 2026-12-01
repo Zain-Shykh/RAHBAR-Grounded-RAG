@@ -3,7 +3,7 @@
 FROM python:3.12-slim-bookworm
 RUN apt-get update \
     && apt-get install -y --no-install-recommends --only-upgrade \
-       libpam-modules libpam-modules-bin libpam-runtime libpam0g libzstd1 \
+       libpam-modules libpam-modules-bin libpam-runtime libpam0g libzstd1 zlib1g \
     && rm -rf /var/lib/apt/lists/*
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 \
     PIP_DISABLE_PIP_VERSION_CHECK=1 HOME=/tmp
