@@ -7,7 +7,7 @@
 | Group member | Roll number |
 | --- | --- |
 | Muhammad Zain | 24i-3126 |
-| Ahmad Jamal | An independent audit of Assignment 03 against the assignment PDF (seven points, all handled after it, `D-148` to `D-153`); the terminal captures in `report.pdf`; Debian package upgrades in the api and indexer Dockerfiles so the CI image scan passes. `git log` shows 6 non-merge commits by him: 4 on Assignment 03 (captures, Dockerfiles), 2 on Assignment 02; most commits are Zain's |
+| Ahmad Jamal | 24i-3006 |
 
 Repository: the submitted branch of the RAHBAR project (`README.md`, section "Assignment 03", has one command per part A to F). Every number below comes from a committed file under `eval/results/`, `docs/evidence/`, `traces/` or `docs/specs/`; `python scripts/check_numbers_a3.py` checks that mechanically.
 
@@ -114,7 +114,7 @@ Measured peaks and chosen values (`f5-resources.txt`): api memory peak 71 Mi, re
 | Member | Contribution |
 | --- | --- |
 | Muhammad Zain | All of Assignment 03: design, code, runs on the cluster, evidence, this report (written with the AI assistant below) |
-| Ahmad Jamal | No code on Assignment 03; an independent audit of it against the assignment PDF (seven points, all handled after it, `D-148` to `D-153`). `git log` shows 2 non-merge commits by him against 283 by Zain on this branch (6 commits by him on all branches, merges included); all are Assignment 02. R3-LOG-6 (commits from both members) is met only in that thin sense |
+| Ahmad Jamal | An independent audit of Assignment 03 against the assignment PDF (seven points, all handled after it, `D-148` to `D-153`); the terminal captures in `report.pdf`; Debian package upgrades in the api and indexer Dockerfiles so the CI image scan passes. `git log` shows 6 non-merge commits by him: 4 on Assignment 03 (captures, Dockerfiles), 2 on Assignment 02; most commits are Zain's |
 
 **AI statement.** Claude Code (a Sonnet model) wrote most of the code, tests, scripts, manifests and this report under Zain's direction; every number was produced by committed scripts and runs. Zain approved the plans and decisions (`docs/OPEN_DECISIONS.md`, `docs/AI-USAGE.md`); Ahmad did not review the code line by line; he audited the finished work against the assignment PDF with another assistant and sent seven points (`docs/Ahmad_review.jpeg`), all handled in `D-148` to `D-153` of `docs/OPEN_DECISIONS.md`.
 
